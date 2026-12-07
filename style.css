@@ -169,6 +169,8 @@ h1, h2 { overflow-wrap: break-word; }
 .poster .statement { margin: clamp(1rem, 2.5vw, 2rem) 0 0; }
 /* The accent band reverses like ink: full bleed, and the band after it starts clean. */
 .band.accent + .band:not(.ink) { border-top: 0; margin: 0; padding-left: var(--margin); padding-right: var(--margin); }
+/* ...and an accent band after a paper band keeps its own full bleed and padding (Keyhole's page). */
+.band:not(.ink) + .band.accent { border-top: 0; margin: 0; padding-left: var(--margin); padding-right: var(--margin); }
 .split .lede + p { margin-top: 1.25rem; }
 .ledger > div:last-child { border-bottom: 0; }
 footer.site .links a { display: inline-block; white-space: nowrap; }
