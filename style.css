@@ -174,3 +174,16 @@ h1, h2 { overflow-wrap: break-word; }
 .split .lede + p { margin-top: 1.25rem; }
 .ledger > div:last-child { border-bottom: 0; }
 footer.site .links a { display: inline-block; white-space: nowrap; }
+/* The licence pages' forms (/thanks/, /redeem/ on meaningless.software, 2026-12-09). */
+.form { max-width: 32rem; margin: 0 0 2rem; }
+.form label { display: block; font-weight: 600; margin: 1.25rem 0 .35rem; }
+.form input, .form select { box-sizing: border-box; width: 100%; font: inherit; color: var(--ink); background: var(--paper);
+  border: 2px solid var(--ink); border-radius: 0; padding: .6rem .75rem; }
+.form .hint { font-size: .9rem; margin: .35rem 0 0; }
+.form button, .copy { font: 800 1rem/1 var(--body); color: var(--paper); background: var(--ink); border: 2px solid var(--ink);
+  border-radius: 0; padding: .8rem 1.25rem; margin-top: 1.5rem; cursor: pointer; }
+.copy { color: var(--ink); background: var(--paper); padding: .5rem .8rem; margin-top: .75rem; font-size: .9rem; }
+.form button[disabled] { opacity: .55; cursor: progress; }
+.keys { max-width: var(--measure); margin: 0 0 2rem; padding: 0; list-style: none; }
+.keys li { border: 2px solid; padding: 1rem 1.25rem; margin: 0 0 1rem; }
+.keys .key { display: block; font: .95rem/1.4 ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anywhere; user-select: all; margin-top: .35rem; }
