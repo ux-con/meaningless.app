@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you · Meaningless Software</title>
+<meta name="description" content="Your licence keys after buying a Meaningless app.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://meaningless.software/thanks/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../#apps">Apps</a>
+    <a href="https://burrow.meaningless.software/">Burrow</a>
+    <a href="https://meaningless.industries/">Meaningless Industries</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band">
+  <h1>Thank you.</h1>
+  <p class="lede">Your keys show here once the licence server has your order, usually within a minute.</p>
+  <form class="form" id="thanks-form" novalidate>
+    <label for="transaction">Transaction</label>
+    <input id="transaction" name="transaction" autocomplete="off" spellcheck="false" required aria-describedby="transaction-hint">
+    <p class="hint" id="transaction-hint">It starts with txn_. It's filled in when you come here from the checkout.</p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hint">
+    <p class="hint" id="email-hint">The one you bought with. Your licence is under it.</p>
+    <button type="submit">Show my keys</button>
+  </form>
+  <div id="result" tabindex="-1" aria-live="polite"></div>
+  <h2 class="section-title">About your purchase</h2>
+  <p>Paddle sells our apps as merchant of record, so your receipt and any refund come through Paddle. Your licence covers you on every Mac you own or use yourself, with every update, for life. If your key doesn't arrive, write to the app's address on its own site with your transaction.</p>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. The Meaningless apps are made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p class="links"><a href="../privacy/">Privacy</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../licence.js" defer></script>
+<script src="../no-orphans.js" defer></script>
+</body>
+</html>
