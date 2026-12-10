@@ -3,7 +3,7 @@
 // browser, and nothing is sent anywhere else. The server answers only this site's origin (Service.withCORS).
 (function () {
   var API = 'https://license.meaningless.software';
-  var NAMES = { bundle: 'Burrow (every app)', vibecheck: 'Vibe Check', mixr: 'MiXR' };
+  var NAMES = { bundle: 'Nowhere (every app)', vibecheck: 'Vibe Check', mixr: 'MiXR' };
   function name(p) { return NAMES[p] || (p.charAt(0).toUpperCase() + p.slice(1)); }
 
   function show(out, msg) { out.textContent = ''; var p = document.createElement('p'); p.textContent = msg; out.appendChild(p); out.focus(); }
