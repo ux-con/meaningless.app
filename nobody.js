@@ -23,7 +23,7 @@ window.NOBODY_ATLAS = {"atlas":{"columns":18,"file":"nobody_atlas.png","rows":15
 // to https://meaningless.industries/nobody/, which nothing links to.
 //
 // The still footer Nobody (since 2026-12-09, the tunnelling one runs on pages with sections; see
-// scripts/build-nobody-site.py for which runs where): the 8-bit master's 03 Neutral, from the Nobody kit (Nothing Matters ›
+// scripts/build-nobody-site.py for which runs where): the 8-bit master's 03 Neutral, from the Nobody kit (Nothing ›
 // Nobody, kit.json), drawn as crisp squares in the page's own ink, so he turns white on a dark page.
 // Nothing is stored or sent: no cookies, no storage, no requests. Your nothing is yours.
 //
