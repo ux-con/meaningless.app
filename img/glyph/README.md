@@ -8,12 +8,17 @@ no icon background, is scaled so its longer side is **400 px** and centered, lea
 the same as Mesh's `img/icon-mark.svg`. The image fills the square's inside: `.mark img` / `.sq img`
 `{ width:100%; height:100%; object-fit:contain }`. The colors come from the app's own icon file.
 
+**The family icons (2026-12-10):** Mesh, Flux, Inlay, Vibe Check and Keyhole are made by `node scripts/make-site-glyphs.mjs`
+from docs/icons/<app>/<Name>.icon (the light colour for paper, `-dark` for ink bands; it copies them to site/ and
+industries-site/). Rerun it after any icon change and bump the pages' `?v=`. Nowhere's is made from SHAPES.nowhere; MiXR
+keeps its own icon.
+
 | App | File | Made from |
 |---|---|---|
-| Mesh | mesh.png, mesh.svg | Mesh's own `icon-mark.svg` (the Mesh session) |
-| Flux | flux.png, flux.svg | Flux.icon: the drop in its teal→violet gradient, the swirl in #6b1fdb |
-| Vibe Check | vibecheck.png, vibecheck.svg | AppIcon.icon smile-check.svg in its coral→violet gradient |
+| Mesh | mesh.png, mesh.svg (paper); mesh-dark.png, mesh-dark.svg (ink) | The family icon (2026-12-09): Mesh.icon's glyph in #c2630a (#f5ad45 on ink) |
+| Flux | flux.png, flux.svg (paper); flux-dark.png, flux-dark.svg (ink) | Flux.icon's Whorl in #0b7a83 (#3cc6cf on ink) |
+| Vibe Check | vibecheck.png, vibecheck.svg (paper); vibecheck-dark.png, vibecheck-dark.svg (ink) | Vibe Check.icon's glyph in #c23b53 (#ff8296 on ink) |
 | MiXR | mixr.png (for paper), mixr-dark.png (for ink bands) | Stagehand AppIcon.icon layers, in its light and dark appearance colors |
 | Nowhere | nowhere.png, nowhere.svg (for paper); nowhere-dark.png, nowhere-dark.svg (for ink bands) | Burrow renamed (2026-12-09). Nowhere.icon's glyph, Connor's "Flat 32": a smooth ladder leaning into a pixel hole 32 pixels across, in ink (#161614) or paper (#f5f3eb), from SHAPES.nowhere in docs/icons/make-icons.html. Burrow's Nobody glyph (burrow.png) is retired. |
-| Inlay | inlay.png, inlay.svg (for paper); inlay-dark.png, inlay-dark.svg (for ink bands) | InlayMark, the app icon (InlayTheme.swift): the Patchwork pieces, the lit one in #8bf25a→#a500f7. On paper the unlit pieces carry the tile's plum (#2b1c40→#120d1c) under the icon's white sheen; on ink they are the icon's own translucent white |
-| Keyhole | keyhole.png, keyhole.svg | Keyhole.icon: the door in its #377fff→#a500f7 gradient (P3 converted), the keyhole in its plum #38066a. Reads on paper and ink |
+| Inlay | inlay.png, inlay.svg (paper); inlay-dark.png, inlay-dark.svg (ink) | Inlay.icon's glyph in #3d7a1f (#7fcf55 on ink) |
+| Keyhole | keyhole.png, keyhole.svg (paper); keyhole-dark.png, keyhole-dark.svg (ink) | Keyhole.icon's glyph in #2b4fd0 (#6f8dff on ink) |
