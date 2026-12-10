@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<!-- Keyhole's door and keyhole (Keyhole.icon), no tile: the door in the icon's blue-to-violet gradient, the keyhole in its deep plum. Longer side 400 of 512, centered. -->
-<defs><linearGradient id="g" x1="0" y1="90" x2="0" y2="348" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#377fff"/><stop offset="1" stop-color="#a500f7"/></linearGradient></defs>
-<g transform="translate(-54.08 -83.53) scale(1.55039)">
-<path d="M 112 336 L 112 178 A 88 88 0 0 1 288 178 L 288 336 Q 288 348 276 348 L 124 348 Q 112 348 112 336 Z" fill="url(#g)"/>
-<path d="M 189.00 239.91 A 30.0 30.0 0 1 1 211.00 239.91 L 231.00 300 L 169.00 300 Z" fill="#38066a" stroke="#38066a" stroke-width="4" stroke-linejoin="round"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><g transform="translate(-22.072 -28.589) scale(0.543)"><path d="M37.9 55A26 26 0 1 1 62.1 55L68.93 87.22Q71 97 61 97H39Q29 97 31.07 87.22Z" transform="translate(107.52 107.52) scale(8.0896)" fill="#2b4fd0"/></g></svg>
