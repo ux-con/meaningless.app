@@ -12,6 +12,10 @@ the same as Mesh's `img/icon-mark.svg`. The image fills the square's inside: `.m
 from docs/icons/<app>/<Name>.icon (the light colour for paper, `-dark` for ink bands; it copies them to site/ and
 industries-site/). Rerun it after any icon change and bump the pages' `?v=`. Nowhere's is made from SHAPES.nowhere; MiXR
 keeps its own icon.
+Each app's own site (its ux-con repo is the source) carries the paper copy in its poster square, under its old file
+name so no page changed: mesh, inlay and vibecheck `img/icon-mark.svg`, flux `img/icon-frame.png`, keyhole
+`img/glyph/keyhole.png`, plus Keyhole's home-screen tile `img/icon-180.png` (AppIcon 512 at 180). Their tab icons stay
+the hollow square. Put new copies there with the contents API after any icon change; run Keyhole's leak-check first.
 
 | App | File | Made from |
 |---|---|---|
