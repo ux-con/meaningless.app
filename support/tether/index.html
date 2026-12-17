@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tether Support · Meaningless Software</title>
+<meta name="description" content="Tether&#x27;s support, from Meaningless Software.">
+<link rel="canonical" href="https://meaningless.software/support/tether/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../../#apps">Apps</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../terms/">Terms</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band prose">
+<h1>Support</h1>
+<p class="note">Tether · Support · <a href="../../privacy/tether/">Privacy</a></p>
+
+
+<div class="boxed">
+  <p><strong>Get in touch.</strong> For a question, a problem or a request, write to <a href="mailto:tether@meaningless.app">tether@meaningless.app</a>. Say which Mac and which macOS version you have, which version of Tether (in its About), and where you got it (Nowhere, this site or Setapp). For the phone, say which iPhone and iOS version.</p>
+  <p class="note">If you use Nowhere, its Logs page can save Tether's recent log to a file. Attaching it helps a great deal. Questions about Claude Code itself, your Claude account or your Anthropic API key are for Anthropic: Tether is made by Meaningless Software, not by Anthropic.</p>
+</div>
+
+<h2 class="section-title">Setting up</h2>
+<ul>
+  <li>Install Claude Code and sign in to it, as Anthropic describes. Tether finds it on your Mac.</li>
+  <li>In Settings › Claude, click Install. That adds Tether's hooks to Claude Code's settings, so each session can tell Tether what it's doing. Nothing is changed until you click.</li>
+  <li>Open a tab and choose Start Claude, or a plain shell.</li>
+</ul>
+
+<h2 class="section-title">A tab's state doesn't change</h2>
+<ul>
+  <li>Check Settings › Claude: it says whether the hooks are installed. Install them again if not.</li>
+  <li>A Claude Code session that was already running before you installed the hooks starts reporting once it's restarted.</li>
+</ul>
+
+<h2 class="section-title">Notifications</h2>
+<p>The first time, macOS asks whether Tether may send notifications. If you said no, turn them on in System Settings › Notifications › Tether. On the iPhone, it's Settings › Notifications › Tether.</p>
+
+<h2 class="section-title">Pairing your iPhone</h2>
+<ol>
+  <li>On your Mac, choose Pair iPhone in Tether's sidebar. Tether shows a code that works once and expires after a few minutes.</li>
+  <li>On your iPhone, open Tether, tap Scan pairing code and point the camera at the code.</li>
+</ol>
+<p>The phone reaches your Mac over Tailscale, if both are on it, or over your own network if you turn on Allow the Local Network in Settings › Phone. If the phone can't connect, check that your Mac is awake and Tether is open, that both are on the same Tailscale network or the same Wi-Fi, and that Tether is allowed in System Settings › Privacy &amp; Security › Local Network. The Setapp edition doesn't connect to an iPhone.</p>
+
+<h2 class="section-title">Ask Claude</h2>
+<ul>
+  <li>Ask Claude uses your own Anthropic API key, which you add on your Mac in Settings › Chat. Usage is billed to your Anthropic account by Anthropic.</li>
+  <li>If Anthropic refuses the key, check it in your Anthropic Console. A key made for a whole organization also needs the workspace it's for.</li>
+</ul>
+
+<h2 class="section-title">Quitting and relaunching</h2>
+<p>Each tab's shell runs in Tether's small helper, tether-host, so quitting or updating Tether leaves your shells running. When Tether opens again, your tabs come back. The helper ends by itself once its last tab is closed.</p>
+
+<h2 class="section-title">A program in a tab asks for Accessibility</h2>
+<p>Tether itself doesn't need it. Programs you run in a tab ask under the name tether-host, the helper that runs your tabs. To allow them, open System Settings › Privacy &amp; Security › Accessibility, click +, press ⇧⌘. to show hidden folders, and choose <code>~/.tether/host/tether-host</code>.</p>
+
+<h2 class="section-title" id="uninstall">Removing Tether</h2>
+<ol>
+  <li>If you installed the hooks, click Remove in Settings › Claude first, so Claude Code's settings are left as they were.</li>
+  <li>Close your tabs, then quit Tether.</li>
+  <li>Drag Tether from Applications to the Trash. If you got it with Nowhere, remove it from Nowhere's Apps page instead. For Setapp, uninstall it from Setapp.</li>
+  <li>To remove what it kept too, delete <code>~/Library/Preferences/com.meaningless.tether.plist</code>, the folders <code>~/Library/Application Support/Tether</code>, <code>~/Library/Logs/Tether</code> and <code>~/.tether</code>, and Tether's items in Keychain Access (search for com.meaningless.tether).</li>
+  <li>If you use Nowhere, its saved logs for Tether are in <code>~/Library/Logs/Nowhere/Apps</code>.</li>
+  <li>On the iPhone, delete Tether for iPhone like any app.</li>
+</ol>
+
+<h2 class="section-title">The purchase</h2>
+<ul>
+  <li>Direct and Nowhere: see <a href="../../terms/">Terms</a> for licences and refunds.</li>
+  <li>Setapp: Tether is included in your Setapp membership; Setapp handles billing.</li>
+</ul>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Tether is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Claude and Claude Code are trademarks of Anthropic, PBC. Tether is not made by Anthropic. Mac, iPhone, macOS and Face ID are trademarks of Apple Inc.</p>
+  <p class="links"><a href="../../privacy/">Privacy</a> <a href="../../terms/">Terms</a> <a href="../../support/" aria-current="page">Support</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../../nobody.js" defer></script>
+<script src="../../no-orphans.js" defer></script>
+</body>
+</html>
