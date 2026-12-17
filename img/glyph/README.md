@@ -1,6 +1,6 @@
 # App glyphs for the square
 
-Connor, 2026-12-06: "the app icon [has] a transparent background and is in the square with the same
+2026-12-06: "the app icon [has] a transparent background and is in the square with the same
 padding as the Mesh logo."
 
 **The spec:** a 512 × 512 PNG on a transparent background. The app's own artwork, with no rounded tile and
@@ -23,6 +23,6 @@ the hollow square. Put new copies there with the contents API after any icon cha
 | Flux | flux.png, flux.svg (paper); flux-dark.png, flux-dark.svg (ink) | docs/icons/flux/glyph-gradient-light.svg (paper) and -dark.svg (ink): the glyph in its icon's gradient (2026-12-14) |
 | Vibe Check | vibecheck.png, vibecheck.svg (paper); vibecheck-dark.png, vibecheck-dark.svg (ink) | docs/icons/vibe/glyph-gradient-light.svg (paper) and -dark.svg (ink): the glyph in its icon's gradient (2026-12-14) |
 | MiXR | mixr.png (for paper), mixr-dark.png (for ink bands) | Stagehand AppIcon.icon layers, in its light and dark appearance colors |
-| Nowhere | nowhere.png, nowhere.svg (for paper); nowhere-dark.png, nowhere-dark.svg (for ink bands) | Burrow renamed (2026-12-09). Nowhere.icon's glyph, Connor's "Flat 32": a smooth ladder leaning into a pixel hole 32 pixels across, in ink (#161614) or paper (#f5f3eb), from SHAPES.nowhere in docs/icons/make-icons.html. Burrow's Nobody glyph (burrow.png) is retired. |
+| Nowhere | nowhere.png, nowhere.svg (for paper); nowhere-dark.png, nowhere-dark.svg (for ink bands) | Burrow renamed (2026-12-09). Nowhere.icon's glyph, the designer's "Flat 32": a smooth ladder leaning into a pixel hole 32 pixels across, in ink (#161614) or paper (#f5f3eb), from SHAPES.nowhere in docs/icons/make-icons.html. Burrow's Nobody glyph (burrow.png) is retired. |
 | Inlay | inlay.png, inlay.svg (paper); inlay-dark.png, inlay-dark.svg (ink) | docs/icons/inlay/glyph-gradient-light.svg (paper) and -dark.svg (ink): the glyph in its icon's gradient (2026-12-14) |
 | Keyhole | keyhole.png, keyhole.svg (paper); keyhole-dark.png, keyhole-dark.svg (ink) | docs/icons/keyhole/glyph-gradient-light.svg (paper) and -dark.svg (ink): the glyph in its icon's gradient (2026-12-14) |
