@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flux Support · Meaningless Software</title>
+<meta name="description" content="Flux&#x27;s support, from Meaningless Software.">
+<link rel="canonical" href="https://meaningless.software/support/flux/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../../#apps">Apps</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../terms/">Terms</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band prose">
+<h1>Support</h1>
+<p class="note"><a href="https://flux.meaningless.software/">Flux</a> · Support · <a href="../../privacy/flux/">Privacy</a> · <a href="../../terms/flux/">Terms</a></p>
+
+
+<div class="boxed">
+  <p><strong>Get in touch.</strong> For a question, a problem or a request, write to <a href="mailto:flux@meaningless.app">flux@meaningless.app</a>. When you write, say which Mac and macOS version you have, how many displays you use, and where you got Flux (Mac App Store, Nowhere, direct download or Setapp).</p>
+  <p class="note">Your version is in Settings › System › About.</p>
+</div>
+
+<h2 class="section-title">Finding your way around</h2>
+<ul>
+  <li>Flux lives in the menu bar: click the drop to switch it on or off, change a few things quickly, or open Settings.</li>
+  <li>In Settings, keys 1 to 6 jump between Color, Flow, Light, Layers, Profiles and System, the arrow keys turn the pages, and ⌘Z undoes your changes one step at a time.</li>
+  <li>Reset in the footer puts the current section back to how Flux came; Profiles › Saved › Reset Everything resets all of it.</li>
+</ul>
+
+<h2 class="section-title">I don't see any smoke</h2>
+<ul>
+  <li>Check that Flux is switched on: the switch at the top of its menu, or Power in Settings.</li>
+  <li>Move the pointer. Flux draws only when something moves, and the smoke fades on its own.</li>
+  <li>Opacity or Brightness may be turned down (Settings › Light › Output).</li>
+  <li>With Behind Apps chosen (Settings › Layers), the smoke shows on the desktop, not over your windows.</li>
+  <li>An app rule may hide the smoke for the app you are using (Settings › Layers › App rules).</li>
+</ul>
+
+<h2 class="section-title">The smoke gets in the way while I work</h2>
+<ul>
+  <li>Choose Behind Apps in Settings › Layers, so the smoke stays on the desktop.</li>
+  <li>Or add app rules: Show Above, Move Behind or Hide, per app. Add App lists the apps you have open.</li>
+  <li>Weave places the smoke window by window; Focused follows the app in front; Hovered follows the window under the pointer.</li>
+  <li>Flare Damping (Settings › Flow) leaves less behind when you move slowly and carefully.</li>
+</ul>
+
+<h2 class="section-title">Clicking pulls the smoke into the pointer</h2>
+<p>That is Click to Gather. Turn it off in Settings › Flow › Brush.</p>
+
+<h2 class="section-title">Screen sharing and recordings</h2>
+<p>Flux stays out of screen shares, recordings and screenshots unless you turn on Show in Screen Shares in Settings › System › General.</p>
+
+<h2 class="section-title">Battery and motion</h2>
+<ul>
+  <li>Battery Saver (Settings › System › General, on by default) draws at a gentler rate on battery, in Low Power Mode, or when your Mac runs hot. The smoke looks the same.</li>
+  <li>When Reduce Motion is on in your Mac's Accessibility settings, the smoke moves more gently and the intro and surprises don't play.</li>
+</ul>
+
+<h2 class="section-title">More than one display</h2>
+<p>Span Displays (Settings › System › General) runs one simulation across all your displays, so smoke flows from one to the next. Turn it off to give each display its own.</p>
+
+<h2 class="section-title">Saving and sharing looks</h2>
+<ul>
+  <li>Profiles › Save keeps the current look under a name. Profiles › Saved loads one; once you change it, Update saves over it and Revert goes back.</li>
+  <li>Export saves a look as a <code>.fluxlook</code> file to send to a friend. Import, or a double-click on the file, adds it to your saved looks. A look carries only colors, flow and light, never your app rules or display settings.</li>
+</ul>
+
+<h2 class="section-title">The menu-bar icon is gone</h2>
+<p>If you use Nowhere, it can show Flux's settings inside its own window and hide Flux's menu-bar icon. Open Flux's room in Nowhere to get to its settings, or turn its menu-bar icon back on there. Without Nowhere running, Flux always shows its icon.</p>
+
+<h2 class="section-title">Uninstalling Flux</h2>
+<ol>
+  <li>If you turned on Launch at Login, turn it off first (Settings › System › General).</li>
+  <li>Quit Flux from its menu.</li>
+  <li>Remove the app:
+    <ul>
+      <li>Mac App Store or direct download: drag Flux from Applications to the Trash.</li>
+      <li>Nowhere: uninstall it from Nowhere.</li>
+      <li>Setapp: uninstall it from Setapp.</li>
+    </ul>
+  </li>
+  <li>To remove your settings and saved looks as well, delete <code>~/Library/Containers/com.meaningless.flux</code>, where Flux keeps them, and <code>~/Library/Containers/com.rabbithole.flux</code> if an older Flux left one. If Nowhere ever saved Flux's diagnostics, they are in <code>~/Library/Logs/Nowhere/Apps</code>.</li>
+</ol>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Flux is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Flux's fluid simulation is based on WebGL Fluid Simulation by Pavel Dobryakov, used under the MIT License.</p>
+  <p class="links"><a href="../../privacy/">Privacy</a> <a href="../../terms/">Terms</a> <a href="../../support/" aria-current="page">Support</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../../nobody.js" defer></script>
+<script src="../../no-orphans.js" defer></script>
+</body>
+</html>
