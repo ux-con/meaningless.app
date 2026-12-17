@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyhole Support · Meaningless Software</title>
+<meta name="description" content="Keyhole&#x27;s support, from Meaningless Software.">
+<link rel="canonical" href="https://meaningless.software/support/keyhole/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../../#apps">Apps</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../terms/">Terms</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band">
+<h1>Support</h1>
+<p class="note"><a href="https://keyhole.meaningless.software/">Keyhole</a> · Support · <a href="../../privacy/keyhole/">Privacy</a> · <a href="../../terms/keyhole/">Terms</a></p>
+
+
+<div class="callout">
+  <p><strong>Get in touch.</strong> For a question, a problem or a request, write to <a href="mailto:keyhole@meaningless.app">keyhole@meaningless.app</a>. Say which version of Keyhole and macOS you have.</p>
+  <p class="note">For connection problems, your own IT team is usually the fastest help, since they run the VPN server. Settings › Diagnostics has Copy Diagnostics, which they'll find useful. Read it before you send it anywhere: it includes your account name, your VPN server's address and network addresses. Passwords and keys are never included.</p>
+</div>
+
+<h2 class="section-title">Setting up</h2>
+<ul class="list">
+  <li>Get your VPN configuration file (it ends in <code>.ovpn</code>) from your IT team. Use the file made for your own account.</li>
+  <li>Drop it into Setup, then sign in with the username and password your IT team gave you.</li>
+  <li>The first time, macOS asks you to allow Keyhole's VPN component: System Settings › General › Login Items &amp; Extensions. Keyhole shows you where.</li>
+</ul>
+
+<h2 class="section-title">It won't sign in</h2>
+<ul class="list">
+  <li>Check that the file is the one for your account. An older or different file can look right and still be refused.</li>
+  <li>If your VPN asks for a six-digit code, use a fresh one. A code that was already used is refused.</li>
+  <li>After several refused sign-ins, some VPN servers block you for a while. Wait, or ask your IT team to clear it.</li>
+</ul>
+
+<h2 class="section-title">Connected, but internal sites don't open</h2>
+<ul class="list">
+  <li>Keyhole checks this for you. If it says internal sites aren't answering, press Test Again.</li>
+  <li>Keyhole sends your organization's names to your organization's DNS, even beside other VPN or DNS tools such as Tailscale. If sites still fail, disconnect and connect again, then send Diagnostics to your IT team.</li>
+</ul>
+
+<h2 class="section-title">The connection dropped</h2>
+<p>Keyhole tells you when the connection drops. If your Mac was offline, it tells you again when the internet is back and offers to reconnect. Otherwise, a click on the keyhole connects again.</p>
+
+<h2 class="section-title">Touch ID codes</h2>
+<ul class="list">
+  <li>If your VPN asks for a six-digit code from an authenticator app, Settings › Touch ID can keep the authenticator secret on this Mac and fill the code in for you.</li>
+  <li>Turn off "Ask for Touch ID right away" to stop the fingerprint prompt appearing when you click the keyhole. Remove Key deletes the secret.</li>
+  <li>Ask your IT team first whether keeping your second factor on the same Mac is allowed where you work.</li>
+</ul>
+
+<h2 class="section-title">Shortcuts</h2>
+<p><kbd>⌃⌥V</kbd> connects or disconnects from anywhere. You can turn it off in Settings › Options.</p>
+
+<h2 class="section-title">Removing Keyhole</h2>
+<p>Remove each profile in Settings › Profiles, which deletes its keychain items and its VPN configuration. Then quit Keyhole and move it to the Trash. If you use Nowhere, uninstalling Keyhole there also removes its VPN component.</p>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Keyhole is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Keyhole is an independent app, not affiliated with, endorsed by or sponsored by OpenVPN Inc. OpenVPN is a registered trademark of OpenVPN Inc., named here only to say which VPNs Keyhole works with. Keyhole's VPN engine is <a href="https://github.com/partout-io/partout">Partout</a> by Davide De Rosa. Mac and macOS are trademarks of Apple Inc.</p>
+  <p class="links"><a href="../../privacy/">Privacy</a> <a href="../../terms/">Terms</a> <a href="../../support/" aria-current="page">Support</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../../nobody.js" defer></script>
+<script src="../../no-orphans.js" defer></script>
+</body>
+</html>
