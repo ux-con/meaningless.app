@@ -1,4 +1,4 @@
-// The licence pages (/thanks/ and /redeem/): one form each, posted to the licence server on Connor's Mac
+// The licence pages (/thanks/ and /redeem/): one form each, posted to the licence server on the owner's Mac
 // (license.meaningless.software, through a Cloudflare Tunnel; licensing/PLAN.md). Nothing is stored in the
 // browser, and nothing is sent anywhere else. The server answers only this site's origin (Service.withCORS).
 (function () {
