@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tether Privacy Policy · Meaningless Software</title>
+<meta name="description" content="Tether&#x27;s privacy policy, from Meaningless Software.">
+<link rel="canonical" href="https://meaningless.software/privacy/tether/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../../#apps">Apps</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../terms/">Terms</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band prose">
+<h1>Privacy Policy</h1>
+<p class="note">Tether · Privacy Policy · <a href="../../support/tether/">Support</a></p>
+
+<p class="effective">Effective 12 December 2026 (updated 16 December 2026: Tether for iPhone, Ask Claude's default instructions, Apple's push service and Live Activities, speech and Dictation, and Tether's own log)</p>
+
+<div class="boxed">
+  <p><strong>The short version: Tether collects nothing about you.</strong> It has no accounts with us, no analytics, no advertising, no tracking and no crash reporting of our own, and it never sends us what you type, what your tabs show or what you send Claude. What you send with Ask Claude goes from your Mac straight to Anthropic, with your own API key, never through us. Besides that, Tether goes online only to reach your own iPhone, if you pair one, and Apple's push service to tell it something; to load the pages you open in its browser; and, in the version you buy from us, to redeem a free code if you use one. Each is described under <a href="#online">What goes over the network</a>.</p>
+</div>
+
+<h2 class="section-title">What stays on your Mac</h2>
+<p>Everything Tether remembers is kept on your Mac, in its own preferences, its own folders and its Keychain items, and nowhere else:</p>
+<ul>
+  <li><strong>Your tabs.</strong> Each tab's shell runs in Tether's helper (tether-host) on this Mac, so your tabs and what they show come back after a quit or relaunch. The helper keeps them in memory, not on disk.</li>
+  <li><strong>Your Ask Claude conversations</strong>, as files in Tether's folder, readable only by your account. Deleting a conversation removes its file.</li>
+  <li><strong>Your Anthropic API key</strong>, if you add one, in Tether's Keychain items. It is sent only to Anthropic, with each request.</li>
+  <li><strong>Paired phones</strong>: each phone's name and the keys made when you paired it, in Tether's Keychain items.</li>
+  <li><strong>Photos and files you send from your phone</strong>, saved in Tether's folder on your Mac so the tab you sent them to can use them.</li>
+  <li><strong>Tether's activity log</strong>, in <code>~/Library/Logs/Tether</code> (up to about 4 MB, then the oldest lines go). It notes what Tether did, such as tabs opening and the phone connecting; it never records what you type in a tab, and never a key.</li>
+  <li><strong>Your choices in the app</strong>: theme, text size, which alerts you get and the rest of Settings.</li>
+  <li><strong>Your license</strong>, and how much of the demo's hour you have used, in Tether's Keychain items.</li>
+</ul>
+<p>If you click Install in Settings › Claude, Tether puts a small script in <code>~/.tether/bin</code> and adds it to Claude Code's own settings file on your Mac, so each Claude Code session can tell Tether, on this Mac only, what it's doing. Remove takes it out again.</p>
+
+<h2 class="section-title" id="online">What goes over the network</h2>
+<ul>
+  <li><strong>Ask Claude</strong>, in Tether for iPhone, only if you add your own Anthropic API key on your Mac. Your phone hands your message to your Mac, and your Mac sends it straight to Anthropic's API (api.anthropic.com): your message, any picture you attach, the earlier messages in that conversation, the instructions in Settings › Chat and the model you picked. Tether's starting instructions include the first name of your Mac account, so Claude can address you; you can change them in Settings › Chat. Tether also asks Anthropic which models your key can use. We never see any of it. Anthropic handles it under your account, as described in Anthropic's own terms and privacy policy.</li>
+  <li><strong>Claude Code</strong> runs in your tabs as its own program and talks to Anthropic itself, under your Claude account and Anthropic's terms. Tether doesn't send it anywhere. The Conductor is a Claude Code session too: what it reads from your other tabs becomes part of that session, and so goes to Anthropic the same way. It reads them only while you have a Conductor open.</li>
+  <li><strong>Your iPhone</strong>, only if you pair Tether for iPhone. The phone and your Mac connect directly, encrypted with keys made when you paired them, over Tailscale if you use it, or over your local network if you allow that in Settings › Phone. Nothing passes through us.</li>
+  <li><strong>Apple's push service</strong>, only if you pair an iPhone and allow its notifications. When the phone isn't connected, your Mac tells it through Apple's push service (APNs) that a tab needs you or has finished. Apple sees only a general alert ("A session needs you.") and, for the phone's Live Activity, how many tabs are working, need you or are done. The tab's name and the details are encrypted so only your phone can read them.</li>
+  <li><strong>The browser beside a tab.</strong> Pages you open load straight from their own sites, which handle what you do there under their own policies. Words you type in its address field that aren't an address are sent to Google as a search.</li>
+  <li><strong>Redeeming a free code</strong>, only in the version from us and only if you enter one: the code and your email go to our license server (license.meaningless.software). See Editions and purchases, below.</li>
+</ul>
+<p>Tether doesn't check for updates by itself, and does not use the internet for anything else.</p>
+
+<h2 class="section-title">Tether for iPhone</h2>
+<p>Tether for iPhone works only with your own Tether on your Mac. It has no account with us and sends us nothing.</p>
+<ul>
+  <li><strong>What it keeps</strong>: the pairing with your Mac and its keys, in the phone's Keychain, and your choices in its Settings. Screenshots of a tab are held only while that screen is open.</li>
+  <li><strong>What it sends</strong>: everything it sends goes to your Mac, over the encrypted connection described above, including photos and files you choose to send to a tab. It also gives your Mac the address Apple's push service needs to reach the phone.</li>
+  <li><strong>Camera</strong>: to scan the pairing code on your Mac, and to take photos you send to a tab.</li>
+  <li><strong>Microphone and speech</strong>: when you hold the mic to talk to Claude, the phone turns your words into text and sends the text to your Mac as a prompt. Where the phone can, this happens on the phone; on phones that can't, Apple's speech recognition does it, under Apple's privacy policy. The sound is not kept.</li>
+  <li><strong>Face ID</strong>: unlocks Tether, unless you turn it off in its Settings. iOS checks your face; Tether only learns whether it matched.</li>
+  <li><strong>Notifications and the Live Activity</strong>: as described under Apple's push service, above. "Show tab names in notifications" shows a tab's name on your phone; the name still travels encrypted.</li>
+</ul>
+
+<h2 class="section-title">Permissions on the Mac, and why</h2>
+<ul>
+  <li><strong>Local Network</strong>, so your paired iPhone can reach Tether on your network.</li>
+  <li><strong>Notifications</strong>, to tell you a tab needs you or has finished. They are shown by macOS on this Mac.</li>
+  <li><strong>Microphone and Speech Recognition</strong>, only for a page in Tether's browser that you allow to use them, as a site would in any browser.</li>
+</ul>
+<p>The mic button in a tab's message bar starts your Mac's own Dictation, which macOS handles under Apple's terms; Tether receives only the text it types. Tether itself doesn't need Accessibility. Programs you run in a tab that ask for it ask under the name tether-host, the helper that runs your tabs.</p>
+
+<h2 class="section-title">With Nowhere</h2>
+<p>If you also use <a href="https://nowhere.meaningless.software/">Nowhere</a>, our app hub, Tether talks to it on your Mac only: to show its settings in Nowhere, hide its menu bar icon, open it at login and say which permissions it has. If you choose Save Logs in Nowhere, Tether writes its own recent log to a file on your Mac for you to send if you want help. Nothing is sent anywhere by itself.</p>
+
+<h2 class="section-title">Editions and purchases</h2>
+<ul>
+  <li><strong>Nowhere and direct download.</strong> These copies are unlocked with a license. A purchase is handled by <a href="https://www.paddle.com">Paddle.com</a>, our reseller and Merchant of Record, which receives what it needs to take payment and charge tax, under its own <a href="https://www.paddle.com/legal/privacy">privacy notice</a>; we never see your card. For each order, Paddle tells our license server your email and what you bought, and the server keeps them with the key it issues so the key can be sent to you again. License keys are checked on your Mac. Redeeming a free code sends the code and your email to our license server (license.meaningless.software), which keeps them with the key it issues. Copies from our website and Nowhere run for an hour as a demo before they need a license. The demo's hour is counted on your Mac only, in Tether's Keychain items; nothing is sent.</li>
+  <li><strong>Setapp.</strong> Setapp's own framework, included in that edition, tells Setapp how much you use Tether so it can manage your membership, under <a href="https://setapp.com/privacy-policy">Setapp's privacy policy</a>. Tether itself adds nothing to that. There's no demo: your Setapp membership opens it. The Setapp edition doesn't connect to an iPhone.</li>
+</ul>
+<p>If you share analytics with app developers in your Mac's or iPhone's settings, Apple may give us anonymous, aggregated crash and usage numbers. You control that in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+
+<h2 class="section-title">What we do not do</h2>
+<ul>
+  <li>We do not collect personal information through the app, apart from the email Paddle passes us when you buy from us and the email you give when you redeem a free code</li>
+  <li>We do not see what you type in Tether, what your tabs show or what you send Claude</li>
+  <li>We do not collect usage data, diagnostics or crash reports ourselves</li>
+  <li>We do not use third-party analytics or advertising</li>
+  <li>We do not sell or share data</li>
+</ul>
+
+<h2 class="section-title">Children</h2>
+<p>Tether does not collect information from anyone, including children.</p>
+
+<h2 class="section-title">If you contact us</h2>
+<p>If you write to us for support, we see what you send us and use it only to answer you.</p>
+
+<h2 class="section-title">This website</h2>
+<p>tether.meaningless.software sets no cookies and runs no analytics. Its one form, for sending us an idea, sends what you write to Meaningless Industries, kept privately and emailed to us, as described under <a href="https://meaningless.industries/legal/#ideas">Ideas you send us</a>. Its typeface, Archivo, loads from Google Fonts, so your browser contacts Google when you visit, as described in <a href="https://developers.google.com/fonts/faq/privacy">Google's Fonts privacy FAQ</a>. The site is hosted on GitHub Pages; GitHub may record visitors' IP addresses for security, as described in the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+<h2 class="section-title">Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2 class="section-title">Contact</h2>
+<p>Questions about this policy: write to <a href="mailto:tether@meaningless.app">tether@meaningless.app</a>.</p>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Tether is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Claude and Claude Code are trademarks of Anthropic, PBC. Tether is not made by Anthropic. Mac, iPhone, macOS and Face ID are trademarks of Apple Inc.</p>
+  <p class="links"><a href="../../privacy/" aria-current="page">Privacy</a> <a href="../../terms/">Terms</a> <a href="../../support/">Support</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../../nobody.js" defer></script>
+<script src="../../no-orphans.js" defer></script>
+</body>
+</html>
