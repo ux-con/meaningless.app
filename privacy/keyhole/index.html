@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyhole Privacy Policy · Meaningless Software</title>
+<meta name="description" content="Keyhole&#x27;s privacy policy, from Meaningless Software.">
+<link rel="canonical" href="https://meaningless.software/privacy/keyhole/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="../../">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="../../#apps">Apps</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../terms/">Terms</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
+<section class="band">
+<h1>Privacy Policy</h1>
+<p class="note"><a href="https://keyhole.meaningless.software/">Keyhole</a> · Privacy Policy · <a href="../../terms/keyhole/">Terms</a> · <a href="../../support/keyhole/">Support</a></p>
+
+<p class="note">Effective <span class="nobr">11 December 2026</span></p>
+
+<div class="callout">
+  <p><strong>The short version: Keyhole collects nothing.</strong> There are no accounts with us, no analytics, no advertising, no tracking and no crash reporting of our own. Keyhole never sends us anything that identifies you. Your VPN traffic goes between your Mac and your organization's VPN server only. Besides the VPN, Keyhole goes online only to check for updates and to redeem a free code if you use one, in the version you buy from us; for the 1-Hour Trial and Unlock purchases and to confirm your purchase with Apple, in the App Store version; and, if you turn Letters on, to read the public list of letters. Each is described under <a href="#online">What goes over the network</a>.</p>
+</div>
+
+<h2 class="section-title">What stays on your Mac</h2>
+<ul class="list">
+  <li><strong>Your VPN profiles</strong>, meaning the configuration file you add (with its certificates and key), your username and your password. They are kept in the macOS keychain, readable only by Keyhole and only on this Mac. They are never synced or backed up off it.</li>
+  <li><strong>Your code key</strong>, if you set up Touch ID codes: the authenticator secret that makes your six-digit codes. It is also kept in the keychain, on this Mac only, and each use needs Touch ID or your Mac's login password. The one-time code itself is removed again once a connection attempt finishes.</li>
+  <li><strong>The VPN configuration</strong> that macOS shows in System Settings › VPN, named after your profile.</li>
+  <li><strong>A connection log</strong>, kept in Keyhole's own folder on this Mac for troubleshooting. Passwords and keys are left out of it. It can include your VPN server's address and network addresses.</li>
+  <li><strong>Settings files</strong> you add for a profile: internal domain names, a host to check, sign-in hints. Kept in Keyhole's preferences on this Mac, and removed with the profile.</li>
+  <li><strong>Your choices in the app</strong>: the keyboard shortcut, whether a click asks for Touch ID, which picture the menu shows.</li>
+  <li><strong>Your license</strong>, and how much of the demo's or trial's hour you have used, in Keyhole's Keychain items.</li>
+</ul>
+<p>Removing a profile in Settings › Profiles deletes its keychain items, code key and VPN configuration.</p>
+
+<h2 class="section-title" id="online">What goes over the network</h2>
+<ul class="list">
+  <li><strong>The VPN connection</strong>, between your Mac and the VPN server named in your configuration file, which your organization runs. Keyhole does not see, log or send your traffic anywhere else.</li>
+  <li><strong>An internal-site check</strong>, only if your profile's settings file names a host to check. A few seconds after connecting, and every few minutes while connected, Keyhole looks up that host and opens a brief connection to it, inside the VPN. Nothing is sent in that connection.</li>
+  <li><strong>Update checks.</strong> The version you buy from us checks for updates about once a day at downloads.meaningless.software. We count those checks, and downloads, to know how many copies are in use: which app and version, the country the request came from, and the hour. If you turn on "Include Mac info with update checks" in the app's settings, each check also says your macOS version (just the number, like 15), the kind of chip (Apple silicon or Intel) and your language, and nothing else. It's off unless you turn it on. We never keep your IP address or anything that identifies you or your Mac. The App Store and Setapp versions don't check with us; Apple or Setapp updates them.</li>
+  <li><strong>Redeeming a free code</strong>, only in the version from us and only if you enter one: the code and your email go to our license server (license.meaningless.software). See Editions and purchases, below.</li>
+  <li><strong>App Store purchases</strong>, only in the App Store version: to make or confirm an App Store purchase with Apple (the 1-Hour Trial and Unlock Keyhole), through macOS.</li>
+</ul>
+<p><strong>Letters.</strong> If you turn on "Letters from Meaningless Industries", the app looks at a public list of letters at downloads.meaningless.software about once a day. That request carries nothing about you, and we don't count or keep it. It's off unless you turn it on.</p>
+<p>Keyhole does not use the internet for anything else.</p>
+
+<h2 class="section-title">Files and the clipboard</h2>
+<ul class="list">
+  <li>Keyhole reads only the files you choose: your VPN configuration file, and an authenticator QR code image if you set up Touch ID codes that way.</li>
+  <li>If you paste a QR code screenshot, Keyhole reads it from the clipboard and then clears the clipboard, so the secret doesn't linger there.</li>
+  <li>Copy Diagnostics puts a report on the clipboard only when you press it. The report includes the app's version, your account name, the connection status and the connection log. It leaves your Mac only if you paste it somewhere yourself.</li>
+</ul>
+
+<h2 class="section-title">Touch ID</h2>
+<p>Touch ID is handled by macOS. Keyhole never receives your fingerprint, only whether the check passed.</p>
+
+<h2 class="section-title">Notifications</h2>
+<p>Connected, dropped and failed-to-connect notices, and a note when a new letter arrives if you turn on Letters, are shown by macOS on this Mac. Nothing is sent to us.</p>
+
+<h2 class="section-title">Other Meaningless Software apps</h2>
+<p>If <a href="https://nowhere.meaningless.software/">Nowhere</a>, the Meaningless Software app hub, is installed, Keyhole exchanges short messages with it on this Mac: where its window is, whether its menu bar icon shows, and a request to uninstall. These never leave your Mac.</p>
+
+<h2 class="section-title">Editions and purchases</h2>
+<ul class="list">
+  <li><strong>Mac App Store.</strong> Keyhole is a free download with a free 1-Hour Trial; after the hour, Unlock Keyhole keeps it running. Purchases and the trial are handled by Apple. The trial's hour is counted on your Mac only, in Keyhole's Keychain items; nothing is sent. To confirm this copy came from the App Store, Keyhole asks Apple, through macOS. We do not receive your name, your Apple Account or your payment details. Apple's handling of that information is covered by Apple's own privacy policy.</li>
+  <li><strong>Nowhere and direct download.</strong> These copies are unlocked with a license. License keys are checked on your Mac. Redeeming a free code sends the code and your email to our license server (license.meaningless.software), which keeps them with the key it issues. Copies from our website and Nowhere run for an hour as a demo before they need a license. The demo's hour is counted on your Mac only, in Keyhole's Keychain items; nothing is sent.</li>
+  <li><strong>Buying directly.</strong> Purchases from us, of Keyhole or of Nowhere, are sold by Paddle.com, our reseller and the merchant of record. Paddle collects your payment and billing details, works out sales tax and sends your receipt; we never see your card. For each order, Paddle tells our license server (license.meaningless.software) your email and what you bought, and the server keeps them with the key it issues so the key can be sent to you again. Paddle's handling of your information is covered by <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>.</li>
+  <li><strong>Setapp.</strong> Setapp's own framework, built into that edition, reports to Setapp when Keyhole starts, quits and is in use. Setapp uses this for your membership and for paying developers, and it is covered by Setapp's privacy policy. Keyhole itself sends nothing else. There's no demo: your Setapp membership opens it.</li>
+</ul>
+<p class="note">These editions are on their way. Each one is described here as it will work, and this page will be updated if that changes.</p>
+
+<h2 class="section-title">What we do not do</h2>
+<ul class="list">
+  <li>We do not collect personal information, apart from the email address Paddle passes us when you buy from us, and the email you give when you redeem a free code</li>
+  <li>We do not collect usage data, diagnostics or crash reports ourselves</li>
+  <li>We do not use third-party analytics or advertising</li>
+  <li>We do not sell or share data, because there is none to sell or share</li>
+</ul>
+<p>If you have chosen to share analytics with app developers in your Mac's settings, Apple may provide anonymous, aggregated crash and usage information. You control that in System Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+
+<h2 class="section-title">This website</h2>
+<p>keyhole.meaningless.software sets no cookies of its own and runs no analytics. Its one form, for sending us an idea, sends what you write to Meaningless Industries, kept privately and emailed to us, as described under <a href="https://meaningless.industries/legal/#ideas">Ideas you send us</a>. Its typeface, Archivo, loads from Google Fonts, so your browser contacts Google when you visit, as described in <a href="https://developers.google.com/fonts/faq/privacy">Google's Fonts privacy FAQ</a>. The site is hosted on GitHub Pages; GitHub may record visitors' IP addresses for security, as described in the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. Visits reach it through Cloudflare, which handles the connection, sees visitors' IP addresses, and may set cookies it needs for security, as described in <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+
+<h2 class="section-title">Your organization</h2>
+<p>Your VPN server is run by your organization, which sees your connection the way any VPN server does: your username, when you connect, and your traffic. That is covered by your organization's own policies, not this one.</p>
+
+<h2 class="section-title">Children</h2>
+<p>Keyhole does not collect information from anyone, including children.</p>
+
+<h2 class="section-title">If you contact us</h2>
+<p>If you write to us for support, we see what you send us and use it only to answer you.</p>
+
+<h2 class="section-title">Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2 class="section-title">Contact</h2>
+<p>Questions about this policy: <a href="mailto:keyhole@meaningless.app">keyhole@meaningless.app</a>.</p>
+</section>
+</main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Keyhole is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Keyhole is an independent app, not affiliated with, endorsed by or sponsored by OpenVPN Inc. OpenVPN is a registered trademark of OpenVPN Inc., named here only to say which VPNs Keyhole works with. Keyhole's VPN engine is <a href="https://github.com/partout-io/partout">Partout</a> by Davide De Rosa. Mac and macOS are trademarks of Apple Inc.</p>
+  <p class="links"><a href="../../privacy/" aria-current="page">Privacy</a> <a href="../../terms/">Terms</a> <a href="../../support/">Support</a> <a href="https://meaningless.industries/">Meaningless Industries</a> <a href="#top">Back to top</a></p>
+</footer>
+<script src="../../nobody.js" defer></script>
+<script src="../../no-orphans.js" defer></script>
+</body>
+</html>
