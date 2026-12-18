@@ -29,7 +29,7 @@
 <h1>Privacy Policy</h1>
 <p class="note">Tether · Privacy Policy · <a href="../../support/tether/">Support</a></p>
 
-<p class="effective">Effective 12 December 2026 (updated 17 December 2026: messages that wait on the iPhone until it connects; 16 December 2026: Tether for iPhone, Ask Claude's default instructions, Apple's push service and Live Activities, speech and Dictation, and Tether's own log)</p>
+<p class="effective">Effective 12 December 2026 (updated 18 December 2026: your other Macs, and an iPhone paired with more than one Mac; 17 December 2026: messages that wait on the iPhone until it connects; 16 December 2026: Tether for iPhone, Ask Claude's default instructions, Apple's push service and Live Activities, speech and Dictation, and Tether's own log)</p>
 
 <div class="boxed">
   <p><strong>The short version: Tether collects nothing about you.</strong> It has no accounts with us, no analytics, no advertising, no tracking and no crash reporting of our own, and it never sends us what you type, what your tabs show or what you send Claude. What you send with Ask Claude goes from your Mac straight to Anthropic, with your own API key, never through us. Besides that, Tether goes online only to reach your own iPhone, if you pair one, and Apple's push service to tell it something; to load the pages you open in its browser; and, in the version you buy from us, to redeem a free code if you use one. Each is described under <a href="#online">What goes over the network</a>.</p>
@@ -42,6 +42,7 @@
   <li><strong>Your Ask Claude conversations</strong>, as files in Tether's folder, readable only by your account. Deleting a conversation removes its file.</li>
   <li><strong>Your Anthropic API key</strong>, if you add one, in Tether's Keychain items. It is sent only to Anthropic, with each request.</li>
   <li><strong>Paired phones</strong>: each phone's name and the keys made when you paired it, in Tether's Keychain items.</li>
+  <li><strong>Paired Macs</strong>: each other Mac's name, its addresses and the keys made when you paired them, in Tether's Keychain items.</li>
   <li><strong>Photos and files you send from your phone</strong>, saved in Tether's folder on your Mac so the tab you sent them to can use them.</li>
   <li><strong>Tether's activity log</strong>, in <code>~/Library/Logs/Tether</code> (up to about 4 MB, then the oldest lines go). It notes what Tether did, such as tabs opening and the phone connecting; it never records what you type in a tab, and never a key.</li>
   <li><strong>Your choices in the app</strong>: theme, text size, which alerts you get and the rest of Settings.</li>
@@ -54,6 +55,7 @@
   <li><strong>Ask Claude</strong>, in Tether for iPhone, only if you add your own Anthropic API key on your Mac. Your phone hands your message to your Mac, and your Mac sends it straight to Anthropic's API (api.anthropic.com): your message, any picture you attach, the earlier messages in that conversation, the instructions in Settings › Chat and the model you picked. Tether's starting instructions include the first name of your Mac account, so Claude can address you; you can change them in Settings › Chat. Tether also asks Anthropic which models your key can use. We never see any of it. Anthropic handles it under your account, as described in Anthropic's own terms and privacy policy.</li>
   <li><strong>Claude Code</strong> runs in your tabs as its own program and talks to Anthropic itself, under your Claude account and Anthropic's terms. Tether doesn't send it anywhere. The Conductor is a Claude Code session too: what it reads from your other tabs becomes part of that session, and so goes to Anthropic the same way. It reads them only while you have a Conductor open.</li>
   <li><strong>Your iPhone</strong>, only if you pair Tether for iPhone. The phone and your Mac connect directly, encrypted with keys made when you paired them, over Tailscale if you use it, or over your local network if you allow that in Settings › Phone. Nothing passes through us.</li>
+  <li><strong>Your other Macs</strong>, only if you pair them (Tether › Connect to Another Mac…). They connect the same way, directly and encrypted with their own keys. A paired Mac sees your tabs' names, folders and status, sees what a tab shows while you have it open there, and can type into it. Forgetting a Mac, or revoking it on this one, ends that. Nothing passes through us.</li>
   <li><strong>Apple's push service</strong>, only if you pair an iPhone and allow its notifications. When the phone isn't connected, your Mac tells it through Apple's push service (APNs) that a tab needs you or has finished. Apple sees only a general alert ("A session needs you.") and, for the phone's Live Activity, how many tabs are working, need you or are done. The tab's name and the details are encrypted so only your phone can read them.</li>
   <li><strong>The browser beside a tab.</strong> Pages you open load straight from their own sites, which handle what you do there under their own policies. Words you type in its address field that aren't an address are sent to Google as a search.</li>
   <li><strong>Redeeming a free code</strong>, only in the version from us and only if you enter one: the code and your email go to our license server (license.meaningless.software). See Editions and purchases, below.</li>
@@ -63,7 +65,7 @@
 <h2 class="section-title">Tether for iPhone</h2>
 <p>Tether for iPhone works only with your own Tether on your Mac. It has no account with us and sends us nothing.</p>
 <ul>
-  <li><strong>What it keeps</strong>: the pairing with your Mac and its keys, in the phone's Keychain, and your choices in its Settings. A message you send while the phone isn't connected to your Mac waits on the phone and goes once it connects: its words are kept in the app's own storage until then, or until you cancel it, and a photo or file you attached waits only in the app's memory. Screenshots of a tab are held only while that screen is open.</li>
+  <li><strong>What it keeps</strong>: the pairing with each Mac you pair and its keys (a separate set for each Mac), in the phone's Keychain, and your choices in its Settings. A message you send while the phone isn't connected to your Mac waits on the phone and goes once it connects: its words are kept in the app's own storage until then, or until you cancel it, and a photo or file you attached waits only in the app's memory. Screenshots of a tab are held only while that screen is open.</li>
   <li><strong>What it sends</strong>: everything it sends goes to your Mac, over the encrypted connection described above, including photos and files you choose to send to a tab. It also gives your Mac the address Apple's push service needs to reach the phone.</li>
   <li><strong>Camera</strong>: to scan the pairing code on your Mac, and to take photos you send to a tab.</li>
   <li><strong>Microphone and speech</strong>: when you hold the mic to talk to Claude, the phone turns your words into text and sends the text to your Mac as a prompt. Where the phone can, this happens on the phone; on phones that can't, Apple's speech recognition does it, under Apple's privacy policy. The sound is not kept.</li>
@@ -73,7 +75,7 @@
 
 <h2 class="section-title">Permissions on the Mac, and why</h2>
 <ul>
-  <li><strong>Local Network</strong>, so your paired iPhone can reach Tether on your network.</li>
+  <li><strong>Local Network</strong>, so your paired iPhone and Macs can reach Tether on your network, and Tether can reach your other paired Macs.</li>
   <li><strong>Notifications</strong>, to tell you a tab needs you or has finished. They are shown by macOS on this Mac.</li>
   <li><strong>Microphone and Speech Recognition</strong>, only for a page in Tether's browser that you allow to use them, as a site would in any browser.</li>
 </ul>
