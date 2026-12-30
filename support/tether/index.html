@@ -32,7 +32,7 @@
 
 <div class="boxed">
   <p><strong>Get in touch.</strong> For a question, a problem or a request, write to <a href="mailto:tether@meaningless.app">tether@meaningless.app</a>. Say which Mac and which macOS version you have, which version of Tether (in its About), and where you got it (Nowhere, this site or Setapp). For the phone, say which iPhone and iOS version.</p>
-  <p class="note">If you use Nowhere, its Logs page can save Tether's recent log to a file. Attaching it helps a great deal. Questions about Claude Code itself, your Claude account or your Anthropic API key are for Anthropic: Tether is made by Meaningless Software, not by Anthropic.</p>
+  <p class="note">If you use Nowhere, its Logs page can save Tether's recent log to a file. Attaching it helps a great deal. Questions about Claude Code itself, your Claude account or your Anthropic API key are for Anthropic: Tether is made by Meaningless Software, not by Anthropic or OpenAI.</p>
 </div>
 
 <h2 class="section-title">Setting up</h2>
@@ -53,10 +53,19 @@
 
 <h2 class="section-title">Pairing your iPhone</h2>
 <ol>
-  <li>On your Mac, choose Pair iPhone in Tether's sidebar. Tether shows a code that works once and expires after a few minutes.</li>
+  <li>On your Mac, choose Pair Device in Tether's menu bar menu or at the bottom of Settings, then your iPhone. Tether shows a code that works once and expires after a few minutes.</li>
   <li>On your iPhone, open Tether, tap Scan pairing code and point the camera at the code.</li>
 </ol>
 <p>The phone reaches your Mac over Tailscale, if both are on it, or over your own network if you turn on Allow the Local Network in Settings › Phone. If the phone can't connect, check that your Mac is awake and Tether is open, that both are on the same Tailscale network or the same Wi-Fi, and that Tether is allowed in System Settings › Privacy &amp; Security › Local Network. The Setapp edition doesn't connect to an iPhone.</p>
+
+<h2 class="section-title">Codex tabs</h2>
+<p>Tether can also run OpenAI's Codex: choose New Codex Tab (<kbd>⌃⌘T</kbd>). It uses the Codex you've installed, or the one inside the ChatGPT app if you have that. Sign in to Codex as OpenAI describes. Questions about Codex or your ChatGPT account are for OpenAI.</p>
+
+<h2 class="section-title">Locking Tether</h2>
+<ul>
+  <li>Turn on Lock Tether in Settings › Tether. It then locks when it starts, when your Mac locks or sleeps, after the time you pick, and when you press <kbd>⌥⌘L</kbd>. Your tabs keep running.</li>
+  <li>Any one of these unlocks it: Touch ID, your Apple Watch, your Mac's password, or Face ID on your paired iPhone.</li>
+</ul>
 
 <h2 class="section-title">Ask Claude</h2>
 <ul>
