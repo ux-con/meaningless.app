@@ -38,32 +38,41 @@
 <h2 class="section-title">Finding your way around</h2>
 <ul>
   <li>Flux lives in the menu bar: click the drop to switch it on or off, change a few things quickly, or open Settings.</li>
-  <li>In Settings, keys 1 to 6 jump between Color, Flow, Light, Layers, Profiles and System, the arrow keys turn the pages, and ⌘Z undoes your changes one step at a time.</li>
-  <li>Reset in the footer puts the current section back to how Flux came; Profiles › Saved › Reset Everything resets all of it.</li>
+  <li>In Settings, keys 1 to 9 jump between Scenes, Look, Color, Air, Interact, Sound, Screen, Keys and System, the arrow keys turn the pages, and ⌘Z undoes your changes one step at a time.</li>
+  <li>The red Reset button at the top of a page puts that page back to how Flux came. It says what will change and asks first.</li>
 </ul>
 
 <h2 class="section-title">I don't see any smoke</h2>
 <ul>
   <li>Check that Flux is switched on: the switch at the top of its menu, or Power in Settings.</li>
-  <li>Move the pointer. Flux draws only when something moves, and the smoke fades on its own.</li>
-  <li>Opacity or Brightness may be turned down (Settings › Light › Output).</li>
-  <li>With Behind Apps chosen (Settings › Layers), the smoke shows on the desktop, not over your windows.</li>
-  <li>An app rule may hide the smoke for the app you are using (Settings › Layers › App rules).</li>
+  <li>Move the pointer. Unless a source (Air › Sources) or Sound is feeding it, Flux draws only when something moves, and the smoke fades on its own.</li>
+  <li>Check that Hands Off is off (Interact › Inputs). With it on, the smoke ignores your pointer, clicks and sound.</li>
+  <li>Opacity or Brightness may be turned down (Settings › Look › Finish).</li>
+  <li>With Behind Apps chosen (Settings › Screen › Placement), the smoke shows on the desktop, not over your windows.</li>
+  <li>An app rule may hide the smoke for the app you are using (Settings › Screen › App Rules).</li>
 </ul>
 
 <h2 class="section-title">The smoke gets in the way while I work</h2>
 <ul>
-  <li>Choose Behind Apps in Settings › Layers, so the smoke stays on the desktop.</li>
-  <li>Or add app rules: Show Above, Move Behind or Hide, per app. Add App lists the apps you have open.</li>
+  <li>Choose Behind Apps in Settings › Screen › Placement, so the smoke stays on the desktop.</li>
+  <li>Or add app rules in Settings › Screen › App Rules: Show Above, Move Behind or Hide, per app. Add App lists the apps you have open.</li>
   <li>Weave places the smoke window by window; Focused follows the app in front; Hovered follows the window under the pointer.</li>
-  <li>Flare Damping (Settings › Flow) leaves less behind when you move slowly and carefully.</li>
+  <li>Flare Damping (Settings › Interact › Pointer) leaves less behind when you move slowly and carefully.</li>
+  <li>Clear Desktop (<kbd>⌃⌥⌘C</kbd>) fades all the smoke away. Hands Off (<kbd>⌃⌥⌘H</kbd>) makes it ignore you. Both can be changed in Settings › Keys.</li>
 </ul>
 
-<h2 class="section-title">Clicking pulls the smoke into the pointer</h2>
-<p>That is Click to Gather. Turn it off in Settings › Flow › Brush.</p>
+<h2 class="section-title">Clicking does something to the smoke</h2>
+<p>Clicks have their own effect, such as Gather, which pulls the smoke into the pointer. Pick another in Settings › Interact › Click, or choose Off.</p>
+
+<h2 class="section-title">The smoke doesn't move to sound</h2>
+<ul>
+  <li>Sound is off until you turn it on. Choose what Flux listens to in Settings › Sound › Listen: what your Mac plays, or a microphone.</li>
+  <li>macOS asks for permission the first time. If you said no, open System Settings › Privacy &amp; Security and allow Flux under Screen &amp; System Audio Recording, in the System Audio Recording Only list, for your Mac's sound, or under Microphone.</li>
+  <li>Hearing your Mac's own sound needs macOS 14.2 or later.</li>
+</ul>
 
 <h2 class="section-title">Screen sharing and recordings</h2>
-<p>Flux stays out of screen shares, recordings and screenshots unless you turn on Show in Screen Shares in Settings › System › General.</p>
+<p>Flux stays out of screen shares, recordings and screenshots unless you turn on Show in Screen Shares in Settings › Screen › Placement.</p>
 
 <h2 class="section-title">Battery and motion</h2>
 <ul>
@@ -72,11 +81,11 @@
 </ul>
 
 <h2 class="section-title">More than one display</h2>
-<p>Span Displays (Settings › System › General) runs one simulation across all your displays, so smoke flows from one to the next. Turn it off to give each display its own.</p>
+<p>Span Displays (Settings › Screen › Placement) runs one simulation across all your displays, so smoke flows from one to the next. Turn it off to give each display its own.</p>
 
 <h2 class="section-title">Saving and sharing looks</h2>
 <ul>
-  <li>Profiles › Save keeps the current look under a name. Profiles › Saved loads one; once you change it, Update saves over it and Revert goes back.</li>
+  <li>Scenes › Save keeps the current look under a name. Scenes › Saved loads one; once you change it, Update saves over it and Revert goes back.</li>
   <li>Export saves a look as a <code>.fluxlook</code> file to send to a friend. Import, or a double-click on the file, adds it to your saved looks. A look carries only colors, flow and light, never your app rules or display settings.</li>
 </ul>
 
