@@ -1,4 +1,4 @@
-// The licence pages (/thanks/ and /redeem/): one form each, posted to the licence server on the owner's Mac
+// The license pages (/thanks/ and /redeem/): one form each, posted to the license server on the owner's Mac
 // (license.meaningless.software, through a Cloudflare Tunnel; licensing/PLAN.md). Nothing is stored in the
 // browser, and nothing is sent anywhere else. The server answers only this site's origin (Service.withCORS).
 (function () {
@@ -35,7 +35,7 @@
       fetch(API + path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body()) })
         .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (r) { r.ok ? onKeys(out, r.j) : show(out, r.j.message || 'That didn’t work. Try again in a minute.'); })
-        .catch(function () { show(out, 'The licence server can’t be reached right now. Try again in a few minutes; your purchase is safe, and Paddle’s receipt email has your order.'); })
+        .catch(function () { show(out, 'The license server can’t be reached right now. Try again in a few minutes; your purchase is safe, and Paddle’s receipt email has your order.'); })
         .then(function () { btn.disabled = false; btn.textContent = label; });
     });
   }
