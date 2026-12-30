@@ -39,7 +39,7 @@
 <ul class="list">
   <li>Get your VPN configuration file (it ends in <code>.ovpn</code>) from your IT team. Use the file made for your own account.</li>
   <li>Drop it into Setup, then sign in with the username and password your IT team gave you.</li>
-  <li>The first time, macOS asks you to allow Keyhole's VPN component: System Settings › General › Login Items &amp; Extensions. Keyhole shows you where.</li>
+  <li>The first time, macOS asks you to allow Keyhole's VPN component. Setup brings the question up and opens the right page of System Settings (General › Login Items &amp; Extensions), with a guide beside it.</li>
 </ul>
 
 <h2 class="section-title">It won't sign in</h2>
@@ -56,7 +56,7 @@
 </ul>
 
 <h2 class="section-title">The connection dropped</h2>
-<p>Keyhole tells you when the connection drops. If your Mac was offline, it tells you again when the internet is back and offers to reconnect. Otherwise, a click on the keyhole connects again.</p>
+<p>Keyhole tells you when the connection drops. If your Mac was offline, it tells you again when the internet is back and offers to reconnect. Otherwise, a click on the keyhole connects again. Choosing Quit in Keyhole's menu disconnects first.</p>
 
 <h2 class="section-title">Touch ID codes</h2>
 <ul class="list">
@@ -68,8 +68,11 @@
 <h2 class="section-title">Shortcuts</h2>
 <p><kbd>⌃⌥V</kbd> connects or disconnects from anywhere. You can turn it off in Settings › Options.</p>
 
+<h2 class="section-title">Price and source code</h2>
+<p>Keyhole is free: no key, no demo and nothing to buy. It's free software under the GNU General Public License, version 3. For the source code, write to <a href="mailto:keyhole@meaningless.app?subject=Keyhole%20source%20code">keyhole@meaningless.app</a> and say which version you have.</p>
+
 <h2 class="section-title">Removing Keyhole</h2>
-<p>Remove each profile in Settings › Profiles, which deletes its keychain items and its VPN configuration. Then quit Keyhole and move it to the Trash. If you use Nowhere, uninstalling Keyhole there also removes its VPN component.</p>
+<p>Choose Uninstall… in Settings › Options. It disconnects, removes the VPN component and its entry in System Settings, and moves Keyhole to the Trash. Turn on Also delete saved profiles and Touch ID keys to remove those too. If you use Nowhere, you can uninstall Keyhole there instead. Dragging Keyhole to the Trash by hand can leave its VPN component behind.</p>
 </section>
 </main>
 <footer class="site">
