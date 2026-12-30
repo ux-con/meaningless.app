@@ -41,7 +41,7 @@
   <li>Check the display is switched on in the menu: Mesh can show on some displays and not others.</li>
   <li>If Reveal is on (Settings › Dots › Reveal), the dots stay hidden until your pointer or a click wakes them. Turn it off, or raise At Rest on the Fade page.</li>
   <li>Dots sit behind your windows. Hide your windows, or look at an empty part of the desktop.</li>
-  <li>Mesh pauses in full screen apps and on battery saver if you've asked it to (Settings › Machine).</li>
+  <li>Mesh pauses on a display where an app is in full screen, and while your Mac is in Low Power Mode. Pause in Full Screen and Pause on Low Power, in Settings › Machine, turn those off.</li>
 </ul>
 
 <h2 class="section-title">Clicks don't ripple</h2>
@@ -52,6 +52,9 @@
   <li>Turn on Sound in Mesh's menu, and pick system audio or the microphone in Settings › Sound.</li>
   <li>For system audio, allow Mesh in System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording. For the microphone, allow it under Microphone.</li>
 </ul>
+
+<h2 class="section-title">A tape is quiet</h2>
+<p>Playing a tape never turns sound on. Turn it on yourself in Settings › Sound › Sources. If sound looks allowed but nothing arrives, the same page says why and has Try Again.</p>
 
 <h2 class="section-title">The weather is wrong or missing</h2>
 <p>Automatic weather needs Location for Mesh (System Settings › Privacy &amp; Security › Location Services) and an internet connection. It comes from MET Norway and updates once an hour. You can also choose the weather by hand in Settings › Sky.</p>
@@ -69,7 +72,7 @@
   <li>Drag Mesh from Applications to the Trash. If you got it with Nowhere, remove it from Nowhere's Apps page instead.</li>
   <li>To remove its settings too, delete <code>~/Library/Preferences/com.meaningless.mesh.plist</code>, and <code>com.rabbithole.Mesh.plist</code> beside it if you had a copy from before December 2026. For the Mac App Store edition, delete the folder <code>~/Library/Containers/com.meaningless.mesh</code>. For Setapp, uninstall it from Setapp.</li>
   <li>If you installed the Mesh screen saver, open System Settings › Screen Saver, Control-click it and choose Delete, or delete <code>MeshScreenSaver.saver</code> from <code>~/Library/Screen Savers</code>.</li>
-  <li>If you use Nowhere, its saved logs for Mesh are in <code>~/Library/Logs/Burrow</code>.</li>
+  <li>If you use Nowhere, its saved logs for Mesh are in <code>~/Library/Logs/Nowhere/Apps</code>.</li>
 </ol>
 
 <h2 class="section-title">The purchase</h2>
